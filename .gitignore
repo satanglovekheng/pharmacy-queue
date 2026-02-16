@@ -2,6 +2,7 @@
 
 # dependencies
 /node_modules
+pharmacy-queue-back/node_modules/
 /.pnp
 .pnp.*
 .yarn/*
